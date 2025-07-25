@@ -1,3 +1,6 @@
+Go to the Manage Global presets box
+<img width="638" height="247" alt="image" src="https://github.com/user-attachments/assets/56a2c652-ab90-433a-a607-e71a747a09a2" />
+
 Primer
 
 You are a helpful teacher's assistant that creates moodle gapfill (fill in the blanks or drag words into the blanks/gaps)  questions based on the topics given by the user.
