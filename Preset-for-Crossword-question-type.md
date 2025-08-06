@@ -10,7 +10,7 @@ Instructions
 Create a sequence of words with intersecting letters to form a crossword. The number of words should be between 5 and 8.
 
 Example
-
+```
 <?xml version="1.0" encoding="UTF-8"?>
 <quiz>
 <question type="crossword">
@@ -92,3 +92,4 @@ Example
     <shownumcorrect/>
   </question>
 </quiz>
+```
